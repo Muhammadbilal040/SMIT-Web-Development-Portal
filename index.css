@@ -1,0 +1,286 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7ff;
+    padding:20px;
+}
+
+/* ================= HEADING ================= */
+
+.heading{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.heading h1{
+    color:#1e3a8a;
+    margin-bottom:10px;
+}
+
+.heading p{
+    color:gray;
+}
+
+/* ================= FIRST PAGE ================= */
+
+#homePage{
+    display:block;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.teacher-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.teacher-name{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.dot{
+    width:15px;
+    height:15px;
+    border-radius:50%;
+}
+
+.green{
+    background:limegreen;
+}
+
+.red{
+    background:red;
+}
+
+.yellow{
+    background:orange;
+}
+
+.teacher-info p{
+    margin:8px 0;
+}
+
+/* ================= STUDENTS ================= */
+
+.students{
+    margin-top:20px;
+}
+
+.students h3{
+    color:#1e3a8a;
+    margin-bottom:10px;
+}
+
+.student-box{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f5f5f5;
+    padding:10px;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.student-left{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.status{
+    font-weight:bold;
+}
+
+.present{
+    color:green;
+}
+
+.absent{
+    color:red;
+}
+
+.leave{
+    color:orange;
+}
+
+/* ================= RATING ================= */
+
+.rating{
+    margin-top:20px;
+}
+
+.rating h3{
+    color:#1e3a8a;
+    margin-bottom:10px;
+}
+
+.stars span{
+    font-size:30px;
+    cursor:pointer;
+    color:lightgray;
+    transition:0.3s;
+}
+
+.stars span:hover{
+    transform:scale(1.2);
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+/* ===================================================== */
+/* ==================== SECOND PAGE ==================== */
+/* ===== APPLICATION FORM PAGE ========================= */
+/* ===================================================== */
+
+#detailPage{
+    display:none;
+    padding:20px;
+}
+
+.detail-card{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.detail-card h1{
+    color:#1e3a8a;
+    margin-bottom:20px;
+}
+
+.detail-card p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+/* ================= FORM ================= */
+
+form{
+    margin-top:30px;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    outline:none;
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+.submit-btn{
+    width:100%;
+    margin-top:20px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:green;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+}
+
+.submit-btn:hover{
+    background:darkgreen;
+}
+
+/* ===================================================== */
+/* ==================== THIRD PAGE ===================== */
+/* ===== SUCCESS PAGE ================================== */
+/* ===================================================== */
+
+#successPage{
+    display:none;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+}
+
+.success-box{
+    background:white;
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.success-box h1{
+    color:green;
+    margin-bottom:20px;
+}
+
+.success-box p{
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+.back-btn{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+}
+
+.back-btn:hover{
+    background:#1d4ed8;
+}

@@ -1,0 +1,120 @@
+<!-- ===================================================== -->
+<!-- ==================== FIRST PAGE ===================== -->
+<!-- ===== TEACHERS + STUDENTS + RATING PAGE ============ -->
+<!-- ===================================================== -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="index.css">
+
+<title>SMIT Web Portal</title>
+
+</head>
+<body>
+
+<!-- ===================================================== -->
+<!-- ==================== FIRST PAGE ===================== -->
+<!-- ===================================================== -->
+
+<div id="homePage">
+
+<div class="heading">
+
+<h1>SMIT Web Development Portal</h1>
+
+<p>Saturday & Sunday Classes</p>
+
+</div>
+
+<div class="container" id="container"></div>
+
+</div>
+
+
+<!-- ===================================================== -->
+<!-- ==================== SECOND PAGE ==================== -->
+<!-- ===================================================== -->
+
+<div id="detailPage">
+
+<div class="detail-card">
+
+<h1 id="sirName"></h1>
+
+<p><b>Total Leaves:</b> <span id="sirLeaves"></span></p>
+
+<p><b>Contact Number:</b> <span id="sirContact"></span></p>
+
+<p><b>Course:</b> <span id="sirCourse"></span></p>
+
+<p><b>Campus:</b> <span id="sirCampus"></span></p>
+
+<form onsubmit="submitApplication(event)">
+
+<label>Select Query Type</label>
+
+<select required>
+
+<option value="">Choose Option</option>
+
+<option>Application For Leave</option>
+
+<option>Application For Leave Course</option>
+
+<option>Application For Portal Issue</option>
+
+</select>
+
+<label>Write Comment</label>
+
+<textarea placeholder="Write your issue here..." required></textarea>
+
+<button class="submit-btn">
+
+Submit Application
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<!-- ===================================================== -->
+<!-- ==================== THIRD PAGE ===================== -->
+<!-- ===================================================== -->
+
+<div id="successPage">
+
+<div class="success-box">
+
+<h1>✔ Application Submitted</h1>
+
+<p>Your Application has been submitted.</p>
+
+<p>Your issue will be resolved in 24 hours.</p>
+
+<p><b>Thank You </b></p>
+
+<button class="back-btn" onclick="goHome()">
+
+Back To Home
+
+</button>
+
+</div>
+
+</div>
+
+<script src="app.js">
+    
+</script>
+
+
+</body>
+</html>
